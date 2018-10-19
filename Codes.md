@@ -1,3 +1,9 @@
+## Code format
+
+All twa codes come in the format `TWA-XXYY`, where `XX` is the stage number and `YY` uniquely identifies the code. The order of unique code identifiers (the `YY`s) is **not** guaranteed.
+
+For example, the hypothetical `TWA-3522` would indicate a negative result in stage `35`, identified as `22`.
+
 These are all of the codes twa currently uses.
 
 If a link is red, it doesn't have a page yet! You can help contribute one by following the format in [[TWA-0001]].
