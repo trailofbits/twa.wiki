@@ -1,6 +1,6 @@
 These are all of the codes twa currently uses.
 
-If a link is read, it doesn't have a page yet! You can help contribute one by following the format in [[TWA-0001]].
+If a link is red, it doesn't have a page yet! You can help contribute one by following the format in [[TWA-0001]].
 
 * [[TWA-0001]]: "Expected port 443 to be open, but it isn't"
 * [[TWA-0101]]: "HTTP redirects to HTTPS using a 302"
