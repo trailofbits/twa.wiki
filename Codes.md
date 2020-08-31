@@ -85,7 +85,6 @@ If a link is red, it doesn't have a page yet! You can help contribute one by fol
 
 * [[TWA-0801]]: "cookie '\${cookie_name}' has 'secure' but no 'httponly' flag"
 * [[TWA-0802]]: "cookie '\${cookie_name}' has no 'secure' flag"
-* [[TWA-0802]]: "cookie '\${cookie_name}' has no 'secure' flag"
 * [[TWA-0803]]: "cookie '\${cookie_name}' has SameSite set to 'lax'"
 * [[TWA-0804]]: "cookie '\${cookie_name}' has SameSite set to 'none' or is not set properly"
 * [[TWA-0805]]: "cookie '\${cookie_name}' has missing or empty 'SameSite' flag"
