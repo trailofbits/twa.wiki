@@ -43,6 +43,13 @@ If a link is red, it doesn't have a page yet! You can help contribute one by fol
 * [[TWA-0221]]: "Expect-CT missing 'enforce' directive"
 * [[TWA-0222]]: "Expect-CT missing 'report-uri' directive"
 * [[TWA-0223]]: "Expect-CT requires missing 'max-age' directive"
+* [[TWA-0224]]: "Access-Control-Allow-Origin' field '*' allows resources to be accessable by any domain."
+* [[TWA-0225]]: "Access-Control-Allow-Origin' field 'null' allows the 'Origin' header to be crafted to grant access to resources on this domain."
+* [[TWA-0226]]: "Access-Control-Allow-Origin' header is not configured properly."
+* [[TWA-0227]]: "Access-Control-Allow-Credentials' value is set to 'false'."
+* [[TWA-0228]]: "Access-Control-Allow-Credentials' header is not configured properly."
+* [[TWA-0229]]: "Cross-Origin-Embedder-Policy' allows cross-origin resources to be fetched without giving explicit permission."
+* [[TWA-0230]]: "Cross-Origin-Opener-Policy' allows the document to be added to its opener's browsing context group."
 
 ### Stage 03 codes
 
